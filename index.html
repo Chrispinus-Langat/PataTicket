@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pata Tickets | Events and tickets in Kenya</title>
+<meta name="description" content="Find events in Kenya and get tickets in three taps. All fees shown upfront. Pay with M-Pesa. No account needed.">
+<link rel="canonical" href="https://example.co.ke/">
+<meta property="og:title" content="Pata Tickets | Events and tickets in Kenya">
+<meta property="og:description" content="Find an event. Pay with M-Pesa. Your ticket works even with poor signal.">
+<meta property="og:image" content="images/og-image.jpeg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#0B0B0F;--sf:#15151B;--rs:#1E1E26;--tx:#F5F1EA;--mu:#A7A39A;--ln:rgba(245,241,234,.14);--v:#C8FF3F;--vb:transparent;--at:#C8FF3F;--hot:#FF5A4F;--ok:#2FBF71}
+[data-theme=light]{--bg:#FAF7F2;--sf:#FFFFFF;--rs:#F1ECE3;--tx:#121217;--mu:#55524B;--ln:rgba(18,18,23,.14);--vb:#121217;--at:#121217}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.6;background:var(--bg);color:var(--tx);padding-bottom:72px;font-variant-numeric:tabular-nums}
+a{color:inherit}img{display:block;max-width:100%}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:800}
+h1{font-size:clamp(2rem,5.4vw,4rem)}h2{font-size:clamp(1.4rem,3vw,2rem)}h3{font-size:1.05rem;font-weight:700;letter-spacing:0}
+:focus-visible{outline:3px solid var(--tx);outline-offset:2px}
+.sk{position:absolute;left:-999px;top:8px;background:var(--v);color:#0B0B0F;padding:8px 14px;border-radius:99px;z-index:99;font-weight:700}.sk:focus{left:8px}
+.w{width:min(1200px,100% - 32px);margin-inline:auto}
+section{margin-block:48px}
+.sh{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px;gap:12px}
+.mu{color:var(--mu)}.sm{font-size:.875rem}
+.demo{background:var(--rs);border-bottom:1px solid var(--ln);text-align:center;font-size:.8rem;padding:6px 12px}
+.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
+.hd .w{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.lg{font-weight:800;font-size:1.25rem;text-decoration:none;display:flex;gap:8px;align-items:center;letter-spacing:-.03em}
+.lg i{width:12px;height:12px;border-radius:50%;background:var(--v);border:1px solid var(--vb)}.lgi{height:28px}
+.sf{position:relative;flex:1 1 220px;min-width:0}
+.sf input{width:100%;background:var(--sf);border:1px solid var(--ln);border-radius:99px;padding:10px 16px 10px 42px;min-height:44px}
+.sf svg{position:absolute;left:14px;top:12px;pointer-events:none}
+#sg{position:absolute;top:50px;left:0;right:0;background:var(--rs);border:1px solid var(--ln);border-radius:16px;list-style:none;padding:6px;z-index:30}
+#sg a{display:block;padding:10px 12px;border-radius:10px;text-decoration:none}#sg a:hover,#sg a:focus{background:var(--sf)}
+.nav{display:flex;gap:8px;align-items:center}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--v);color:#0B0B0F;border:1px solid var(--vb);font-weight:700;padding:10px 20px;min-height:44px;border-radius:99px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.g{background:transparent;color:var(--tx);border-color:var(--ln)}.btn.sm{min-height:36px;padding:6px 14px}
+.bd{background:var(--v);color:#0B0B0F;border-radius:99px;font-size:.7rem;font-weight:800;padding:0 7px;margin-left:4px}
+select,input[type=text],input[type=email],input[type=tel],input[type=number],textarea{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:10px 14px;min-height:44px;width:100%}
+select{width:auto}
+label{display:block;font-weight:600;font-size:.875rem;margin:12px 0 4px}
+.err{color:var(--tx);background:var(--rs);border-left:4px solid var(--hot);padding:8px 12px;border-radius:8px;margin-top:6px;font-size:.875rem}
+.hero{display:grid;position:relative;margin-top:24px}
+.sl{grid-area:1/1;display:grid;grid-template-columns:1fr 1.3fr;gap:32px;align-items:center;opacity:0;visibility:hidden;transition:opacity .6s}
+.sl.on{opacity:1;visibility:visible}
+.sl .im{border-radius:20px;width:100%}
+.hm{display:flex;gap:16px;flex-wrap:wrap;color:var(--mu);margin:16px 0 24px;font-weight:500}
+.hc{display:flex;gap:8px;align-items:center;margin-top:20px}
+.dot{width:32px;height:44px;background:none;border:0;cursor:pointer;position:relative}.dot:after{content:"";position:absolute;left:0;right:0;top:20px;height:4px;border-radius:4px;background:var(--ln)}
+.dot.on:after{background:var(--tx)}
+.bar{height:4px;flex:1;background:var(--ln);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--v);transform-origin:left;animation:fill 5s linear forwards}
+.hero.p .bar i{animation-play-state:paused}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:4px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--ln);background:var(--sf);border-radius:99px;padding:8px 16px;cursor:pointer;min-height:40px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.chip.on{background:var(--v);color:#0B0B0F;border-color:var(--vb)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:24px 20px}
+.card{position:relative;display:flex;flex-direction:column;gap:8px}
+.pw{position:relative;border-radius:18px;overflow:hidden;background:var(--rs);display:block}
+.im{width:100%;object-fit:cover;opacity:0;transition:opacity .4s;background:var(--rs)}.im.ok{opacity:1}
+.pw:not(:has(.ok)):not(:has(.ph)){animation:pulse 1.4s infinite alternate}
+@keyframes pulse{to{opacity:.6}}
+.ph{display:grid;place-items:center;text-align:center;background:var(--rs);color:var(--mu);border:1px dashed var(--ln);border-radius:18px;font-weight:600;padding:16px;width:100%}
+.db{position:absolute;left:10px;top:10px;background:var(--bg);color:var(--tx);border-radius:12px;padding:4px 10px;text-align:center;line-height:1.1;font-weight:800;font-size:1.1rem;border:1px solid var(--ln)}.db small{display:block;font-size:.65rem;font-weight:600}
+.st{position:absolute;left:10px;bottom:10px;border-radius:99px;padding:2px 10px;font-size:.75rem;font-weight:800;color:#0B0B0F;background:var(--hot)}.st.ok2{background:var(--ok)}
+.hb{position:absolute;right:8px;top:8px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);cursor:pointer;display:grid;place-items:center;color:var(--tx)}
+.hb[aria-pressed=true] .ic{fill:var(--hot);stroke:var(--hot)}
+.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.pr{font-weight:700}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+.cat{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:18px;text-decoration:none;display:grid;gap:8px;font-weight:700;cursor:pointer;text-align:left}
+.cat:hover{background:var(--rs)}
+.band{background:var(--v);color:#0B0B0F;border-radius:20px;padding:clamp(24px,5vw,48px);display:flex;gap:24px;justify-content:space-between;align-items:center;flex-wrap:wrap;border:1px solid var(--vb)}
+.band .btn{background:#0B0B0F;color:#F5F1EA;border-color:#0B0B0F}
+.box{background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:20px}
+.fb{position:sticky;top:64px;z-index:10;background:var(--bg);padding:12px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--ln)}
+.ev{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:40px;align-items:start}
+.panel{position:sticky;top:88px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-block:20px}
+.facts div{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:12px}.facts b{display:block;font-size:.75rem;color:var(--mu);font-weight:600}
+.tr{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--ln)}
+.sp{display:flex;align-items:center;gap:6px}.sp button{width:40px;height:40px;border-radius:50%;border:1px solid var(--ln);background:var(--rs);cursor:pointer;display:grid;place-items:center}.sp button:disabled{opacity:.35}.sp output{min-width:24px;text-align:center;font-weight:700}
+.tot div{display:flex;justify-content:space-between;padding:3px 0}.tot .t{font-weight:800;font-size:1.2rem;border-top:1px solid var(--ln);margin-top:6px;padding-top:8px}
+.buy{display:none;position:fixed;left:0;right:0;bottom:56px;z-index:15;background:var(--sf);border-top:1px solid var(--ln);padding:10px 16px;justify-content:space-between;align-items:center}
+.tb{display:none;position:fixed;bottom:0;left:0;right:0;z-index:16;background:var(--bg);border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom,0)}
+.tb a{flex:1;text-align:center;padding:8px 4px;font-size:.7rem;font-weight:600;text-decoration:none;display:grid;justify-items:center;min-height:56px}
+.tb a[aria-current]{color:var(--at)}
+.sec{margin-block:32px}.sec h2{margin-bottom:12px}
+.tl{list-style:none;border-left:2px solid var(--ln);padding-left:16px}.tl li{margin:10px 0}
+details{border-bottom:1px solid var(--ln);padding:12px 0}summary{font-weight:700;cursor:pointer;min-height:32px}
+.steps{display:flex;gap:8px;margin-bottom:20px}.steps div{flex:1;height:6px;border-radius:6px;background:var(--ln)}.steps .on{background:var(--v)}
+.hold{font-weight:700;background:var(--rs);border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.co{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;align-items:start}
+.tk{background:var(--sf);border:1px solid var(--ln);border-radius:20px;display:grid;grid-template-columns:1fr 140px;overflow:hidden;margin-bottom:16px}
+.tk>div{padding:16px}.tk .q{background:#fff;color:#000;display:grid;place-items:center;padding:8px;border-left:2px dashed var(--ln);cursor:pointer;border:0;border-left:2px dashed var(--ln)}
+.tk svg{width:100%;height:auto}
+dialog{border:1px solid var(--ln);background:var(--sf);color:var(--tx);border-radius:20px;padding:20px;width:min(520px,calc(100% - 24px))}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog.sheet{margin:auto auto 0;border-radius:20px 20px 0 0}
+.qd{background:#fff;padding:16px;border-radius:16px;margin-block:12px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.toast{position:fixed;left:50%;bottom:130px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 18px;border-radius:99px;z-index:50;font-weight:600;transition:opacity .3s;opacity:0;pointer-events:none}.toast.on{opacity:1}
+footer{border-top:1px solid var(--ln);margin-top:64px;padding:40px 0}
+footer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px}
+footer a{display:block;padding:4px 0}
+.hide{display:none!important}
+@media(max-width:860px){.sl{grid-template-columns:1fr;gap:16px}.sl .im{order:-1}.ev,.co{grid-template-columns:1fr}.panel{display:none}.buy,.tb{display:flex}.nav .dk{display:none}.fb{top:112px}.grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}.tk{grid-template-columns:1fr 110px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.ph{font-weight:800;font-size:clamp(1rem,2vw,1.5rem);letter-spacing:-.02em;line-height:1.15;background:linear-gradient(160deg,var(--rs),var(--sf));border:1px solid var(--ln);box-shadow:inset 0 -6px 0 var(--v);color:var(--tx)}
+
+.hd{background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.card{transition:transform .25s}.card:hover,.card:focus-within{transform:translateY(-4px)}.card:active{transform:scale(.98)}
+.cat{transition:transform .2s}.cat:hover,.cat:active{transform:translateY(-2px)}
+.sh h2:before{content:"";display:inline-block;width:10px;height:10px;background:var(--v);border:1px solid var(--vb);border-radius:3px;margin-right:12px;transform:rotate(45deg)}
+.ey{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--ln);border-radius:99px;padding:4px 14px;background:var(--sf)}
+.ey:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--v);box-shadow:0 0 0 1px var(--vb)}
+.pf{position:relative;align-content:end;justify-items:start;text-align:left;gap:10px;padding:18px 18px 22px;background:repeating-linear-gradient(135deg,transparent 0 14px,var(--ln) 14px 15px),linear-gradient(165deg,var(--rs),var(--sf));font-size:clamp(1.1rem,2.2vw,1.7rem);box-shadow:none;border-style:solid;overflow:hidden}
+.pf .pk{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--v);color:#0B0B0F;border-radius:99px;padding:2px 10px}
+.pf:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:5px;background:var(--v);border-radius:5px 5px 0 0}
+.sl .pf{font-size:clamp(1.4rem,3.4vw,2.6rem)}
+.stub{border-top:6px solid var(--v);border-radius:20px}
+.hero{padding:clamp(8px,2vw,24px);border:1px solid var(--ln);border-radius:28px;background:linear-gradient(180deg,var(--sf),var(--bg))}
+.facts div{display:grid;gap:2px}.facts div b{text-transform:uppercase;letter-spacing:.06em;font-size:.68rem}
+footer{background:var(--sf)}
+@media print{.hd,.tb,.buy,footer,.demo,.btn,.hb,.toast{display:none!important}body{background:#fff;color:#000}.tk{break-inside:avoid;border-color:#000}}
+</style>
+</head>
+<body>
+<a class="sk" href="#app">Skip to content</a>
+<div class="demo" role="note">Pata lists real events from public sources. Tickets are sold by each event's own seller. Pata checkout is not live yet.</div>
+<header class="hd"><div class="w">
+<a class="lg" href="#/"><img class="lgi" src="images/logo.svg" alt=""><i></i><span id="bn">Pata Tickets</span></a>
+<form class="sf" id="sf" role="search"><svg class="ic" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.300-4.300"/></svg><input id="q" type="search" autocomplete="off" aria-label="Search events, artists, venues" placeholder="Search events, artists, venues (press /)" style="background:var(--sf);border:1px solid var(--ln);border-radius:99px;color:var(--tx)"><ul id="sg" class="hide"></ul></form>
+<div class="nav"><select id="city" aria-label="City"></select>
+<a class="btn g sm" href="#/tickets"><span data-i="my">My tickets</span><span class="bd" id="cnt">0</span></a>
+<a class="btn g sm dk" href="#/organisers" data-i="sell">Sell tickets</a>
+<button class="btn g sm" id="lang" aria-label="Switch language">SW</button>
+<button class="btn g sm" id="th" aria-label="Toggle light and dark theme"><svg class="ic" viewBox="0 0 24 24"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></svg></button></div>
+</div></header>
+<main id="app" class="w" tabindex="-1"></main>
+<div class="sr" id="live" aria-live="polite" style="position:absolute;left:-999px"></div>
+<div class="toast" id="toast" role="status"></div>
+<nav class="tb" aria-label="Main"><a href="#/" data-t="home"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg><span data-i="disc">Discover</span></a><a href="#/events" data-t="events"><svg class="ic" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.300-4.300"/></svg><span data-i="search">Search</span></a><a href="#/saved" data-t="saved"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-4.600-9.300-9A5.300 5.300 0 0 1 12 6.300 5.300 5.300 0 0 1 21.300 12C19 16.400 12 21 12 21z"/></svg><span data-i="saved">Saved</span></a><a href="#/tickets" data-t="tickets"><svg class="ic" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 0 4 2 2 0 0 1 0 4v2h18v-2a2 2 0 0 1 0-4 2 2 0 0 1 0-4V6H3zM14 6v12"/></svg><span data-i="my">My tickets</span></a></nav>
+<dialog id="sheet" class="sheet" aria-label="Choose tickets"></dialog>
+<dialog id="qd" aria-label="Ticket QR code"></dialog>
+<noscript><div class="w"><h1>Pata Tickets</h1><p>Events and tickets in Kenya. Turn on JavaScript to search and filter.</p><ul><li>Konshens: Dancehall Detention. Fri 18 Dec 2026, Sarit Expo Centre, Westlands.</li><li>Jack White Live in Nairobi. Fri 18 Dec 2026, Masshouse, Ngong Racecourse.</li><li>SolFest 2026 by Sauti Sol. 17 to 19 Dec 2026, Nairobi.</li><li>Odeal Live in Nairobi. Sat 19 Dec 2026.</li><li>Major League DJz in Nairobi. Fri 18 Dec 2026.</li><li>The Christmas Village at Junction Mall. Sun 20 Dec 2026.</li></ul></div></noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+/* ===== CONFIG: replace everything marked PLACEHOLDER =====
+Images (images/): hero-1..4.jpeg (16:9), hero-reel.mp4 (videos/), poster-1..12.jpeg (4:5), banner-1..12.jpeg (16:9),
+organiser-1..6.jpeg, venue-1..6.jpeg (4:3), og-image.jpeg, logo.svg */
+const CFG={brand:'Pata Tickets',country:'Kenya',cur:'KES',feePct:5,feeFlat:15,orgPct:3,hold:10,low:20,
+cities:['Nairobi'],
+cats:['Music','Nightlife','Family'],
+refund:'PLACEHOLDER: Refunds are available up to 48 hours before the event. Booking fees are not refunded. If the organiser cancels, you get everything back, fees included.',
+contact:{tel:'+254700000000',wa:'254700000000',mail:'help@example.co.ke'}};
+const N0=Math.floor((Date.now()+10800000)/864e5)*864e5-10800000,iso=m=>new Date(m+10800000).toISOString().slice(0,19)+'+03:00';
+const sl=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+// REAL LISTINGS, checked 13 Dec 2026 against ticket-seller pages and press. Prices are not copied here: the seller page always shows the real price.
+// Images: Pata does not own press photos. Drop licensed artwork into images/ with the names above. Until then each event shows a typographic poster.
+const L=(n,t,c,venue,area,start,end,o)=>({id:'e'+n,slug:sl(t),title:t,category:c,tags:o.tags||[],start,end,doors:o.doors||null,noTime:!!o.noTime,venue,area,city:'Nairobi',
+map:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(venue+' '+area+' Nairobi'),poster:`images/poster-${n}.jpeg`,banner:`images/banner-${n}.jpeg`,hero:o.hero?`images/hero-${o.hero}.jpeg`:null,venueImg:`images/venue-${n}.jpeg`,focus:'50% 30%',
+description:o.d,schedule:o.sch,ageLimit:o.age||'Check the seller page',access:'Not listed. Ask the organiser before you travel.',getThere:'Use the map link. Plan your ride-hail drop-off and parking before you go, as roads fill up on show nights.',
+organiser:{name:o.org,verified:false},refund:o.ref||'Refund rules are set by the ticket seller. Read them before you pay.',featured:!!o.hero,trendingScore:o.tr||50,tiers:[],ext:{seller:o.seller,url:o.url||'',src:o.src}});
+const EV=[
+L(1,'Konshens: Dancehall Detention','Music','Sarit Expo Centre','Westlands','2026-12-18T18:00:00+03:00','2026-12-18T23:59:00+03:00',{hero:1,tr:95,noTime:1,doors:'2026-12-18T18:00:00+03:00',age:'18+ only',org:'Talent Africa Group Kenya with Homeboyz Entertainment',seller:'Tikiti',src:'https://ghettoradio.co.ke/konshens-returns-to-nairobi-to-headline-dancehall-detention-high-school-reunion-bash-at-sarit-expo-centre/',ref:'Tikiti lists these tickets as non-refundable.',d:'Jamaican dancehall star Konshens headlines a high school reunion themed concert. DJ G Money and DJ Henno play, and Azeezah Hashim hosts.',sch:[['Gates open','6:00 PM'],['Headliner','Konshens, with DJ G Money and DJ Henno']]}),
+L(2,'Jack White Live in Nairobi','Music','Masshouse, Ngong Racecourse','Ngong Road','2026-12-18T18:00:00+03:00','2026-12-18T23:59:00+03:00',{hero:2,tr:90,noTime:1,org:'See the official HustleSasa store',seller:'HustleSasa',url:'https://jackwhite.hustlesasa.shop',src:'https://allafrica.com/stories/202611040293.html',d:'Grammy-winning rock musician Jack White plays an intimate Nairobi show in a venue with a capacity of 2,000. Tickets are limited and sold only through the official store.',sch:[['Show','Start time is not listed. Check the HustleSasa store.']]}),
+L(3,'SolFest 2026 by Sauti Sol','Music','Venue on the SolFest store','Nairobi','2026-12-17T18:00:00+03:00','2026-12-19T23:59:00+03:00',{hero:3,tr:88,noTime:1,org:'Sauti Sol',seller:'HustleSasa (SolFest store)',src:'https://www.riotimesonline.com/what-to-do-in-nairobi-in-december-2026/',d:'The festival of Kenyan band Sauti Sol runs 17 to 19 December.',sch:[['17 Dec','VIP Show'],['18 Dec','Safari Oontz, an electronic day'],['19 Dec','Fan Show']]}),
+L(4,'Odeal Live in Nairobi','Music','Venue to be confirmed','Nairobi','2026-12-19T18:00:00+03:00','2026-12-19T23:59:00+03:00',{hero:4,tr:70,noTime:1,org:'Not listed',seller:'The organiser',src:'https://www.kbc.co.ke/rnb-musician-odeal-set-to-perform-in-nairobi-in-december/',d:'British-Nigerian RnB singer Odeal plays Nairobi on 19 December. It is the Africa leg of his 2026 world tour, alongside Lagos and Kampala.',sch:[['Show','Time and venue are not listed yet.']]}),
+L(5,'Major League DJz in Nairobi','Nightlife','Venue to be confirmed','Nairobi','2026-12-18T20:00:00+03:00','2026-12-19T04:00:00+03:00',{tr:75,noTime:1,org:'Not listed',seller:'The organiser',src:'https://citizen.digital/article/get-your-savings-ready-a-list-of-all-the-concerts-set-to-go-down-in-kenya-this-december-n287561',d:'South African twin brothers Bandile and Banele Mbere, known as Major League DJz, are listed for Nairobi on 18 December.',sch:[['Show','Time and venue are not listed yet.']]}),
+L(6,'The Christmas Village at Junction Mall','Family','Junction Mall','Dagoretti Road','2026-12-20T10:00:00+03:00','2026-12-20T18:00:00+03:00',{tr:60,noTime:1,age:'Families',org:'Bubbles and Brushes',seller:'The organiser',src:'https://allevents.in/nairobi/christmas',d:'Kids can meet Santa at Bubbles and Brushes: The Christmas Village on Sunday 20 December.',sch:[['Meet Santa','Sunday 20 December. Check the listing for times.']]})];
+const LT={en:{disc:'Discover',search:'Search',saved:'Saved',my:'My tickets',sell:'Sell tickets',get:'Get tickets',from:'from',free:'Free',karibu:'Welcome'},sw:{disc:'Gundua',search:'Tafuta',saved:'Zilizohifadhiwa',my:'Tiketi zako',sell:'Uza tiketi',get:'Pata tiketi',from:'kuanzia',free:'Bure',karibu:'Karibu'}};
+const PAY={ // TODO: replace simulators with your server. Server calls Safaricom Daraja STK Push, then confirms via callback URL.
+mpesa:{stkPush:(phone,amt,ref)=>new Promise(r=>setTimeout(()=>r(/0$/.test(phone)?{ok:false,reason:'The request was cancelled on the phone. No money was taken.'}:{ok:true,receipt:'SIM'+Math.random().toString(36).slice(2,9).toUpperCase()}),3500))},
+card:{redirect:o=>{/* TODO: POST order to server, receive hosted payment URL, location.href=url. Never collect card numbers here. */return Promise.resolve({ok:true})}}};
+/* ===== helpers ===== */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const ls={g:(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},s:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P={sun:'M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 1v3M12 20v3M4.2 4.2l2.100 2.100M17.700 17.700l2.100 2.100M1 12h3M20 12h3M4.200 19.800l2.100-2.100M17.700 6.300l2.100-2.100',moon:'M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z',heart:'M12 21s-7-4.600-9.300-9A5.300 5.300 0 0 1 12 6.300 5.300 5.300 0 0 1 21.300 12C19 16.400 12 21 12 21z',pin:'M12 21s7-6.100 7-11a7 7 0 1 0-14 0c0 4.900 7 11 7 11zM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5',cal:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',clock:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2',share:'M4 12v7h16v-7M12 3v13M8 7l4-4 4 4',plus:'M12 5v14M5 12h14',minus:'M5 12h14',check:'M5 12l5 5 9-10',
+Music:'M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',Comedy:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM8 14c1 2 7 2 8 0M9 9h.01M15 9h.01',Sports:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',Arts:'M12 3a9 9 0 0 0 0 18c2 0 2-2 1-3s0-3 2-3h3a3 3 0 0 0 3-3 9 9 0 0 0-9-9z',Food:'M7 3v8a2 2 0 0 0 4 0V3M9 11v10M17 3c-2 2-2 8 0 9v9',Conferences:'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0',Nightlife:'M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z',Family:'M3 11l9-8 9 8M5 10v10h14V10',Community:'M12 21s7-6.100 7-11a7 7 0 1 0-14 0c0 4.900 7 11 7 11z'};
+const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[n]}"/></svg>`;
+const S={city:ls.g('pt_city','All'),saved:ls.g('pt_saved',[]),tix:ls.g('pt_tix',[]),lang:ls.g('pt_lang','en'),cart:null,co:null,f:ls.g('pt_f',{q:'',cat:'',date:'',max:0,free:false,online:false,sort:'soon',view:'list'})};
+const t=k=>LT[S.lang][k]||k,M=n=>n?CFG.cur+' '+n.toLocaleString('en-KE'):t('free');
+const fee=p=>p?Math.round(p*CFG.feePct/100)+CFG.feeFlat:0;
+const tz={timeZone:'Africa/Nairobi'},fd=i=>new Date(i).toLocaleDateString('en-KE',{weekday:'short',day:'numeric',month:'short',...tz}),ft=i=>new Date(i).toLocaleTimeString('en-KE',{hour:'numeric',minute:'2-digit',hour12:true,...tz});
+const tm=e=>e.noTime?'Time on seller page':ft(e.start);const when=e=>{const d=dd(e);return d<=0?'Today':d==1?'Tomorrow':'In '+d+' days'};const dd=e=>Math.floor((Date.parse(e.start)-N0)/864e5),past=e=>Date.parse(e.end)<Date.now();
+const wd=new Date(N0+10800000).getUTCDay(),WK=wd==0?[0,0]:wd==6?[0,1]:[6-wd,7-wd];
+const left=e=>e.tiers.reduce((a,x)=>a+x.remaining,0),minP=e=>e.ext?Infinity:Math.min(...e.tiers.filter(x=>x.remaining>0||left(e)==0).map(x=>x.price));
+const stat=e=>{if(e.ext)return'';const l=left(e),tt=e.tiers.reduce((a,x)=>a+x.total,0);return l==0?'Sold out':e.tiers.some(x=>x.remaining>0&&x.remaining<CFG.low)?'Few left':(tt-l)/tt>=.75?'Selling fast':''};
+const save=()=>{ls.s('pt_saved',S.saved);ls.s('pt_tix',S.tix);ls.s('pt_f',S.f);ls.s('pt_city',S.city);ls.s('pt_lang',S.lang)};
+const toast=m=>{const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600)};
+const im=(s,a,r,f,ph,sub)=>`<img class="im" src="${s}" alt="${esc(a)}" loading="lazy" decoding="async" style="aspect-ratio:${r};object-position:${f||'50% 30%'}" data-ph="${esc(ph||'Image coming soon')}" data-sub="${esc(sub||'')}">`;
+const qr=(x)=>{try{const q=qrcode(0,'M');q.addData(x);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true})}catch(e){return'<div class="ph">QR unavailable offline</div>'}};
+addEventListener('error',e=>{const i=e.target;if(!i||i.tagName!=='IMG')return;if(i.classList.contains('lgi'))return i.remove();const d=document.createElement('div');d.className='ph';d.style.aspectRatio=i.style.aspectRatio;if(i.dataset.sub){const a=document.createElement('span'),b=document.createElement('b');a.className='pk';a.textContent=i.dataset.sub;b.textContent=i.dataset.ph;d.append(a,b);d.classList.add('pf')}else d.textContent=i.dataset.ph;i.replaceWith(d)},true);
+addEventListener('load',e=>{if(e.target.tagName==='IMG')e.target.classList.add('ok')},true);
+/* ===== views ===== */
+const card=e=>{const s=stat(e),sv=S.saved.includes(e.id),p=minP(e);return`<article class="card"><div class="pw"><a href="#/event/${e.slug}" data-pf="${e.id}" aria-label="${esc(e.title)}">${im(e.poster,e.title+' poster','4/5',e.focus,e.title,e.category+' · '+fd(e.start))}</a><div class="db">${new Date(e.start).toLocaleDateString('en-KE',{day:'numeric',...tz})}<small>${new Date(e.start).toLocaleDateString('en-KE',{month:'short',...tz})}</small></div>${s?`<span class="st ${s=='Sold out'?'':'ok2'}" style="${s=='Sold out'?'':'background:var(--hot)'}">${s}</span>`:''}<button class="hb" data-act="save" data-id="${e.id}" aria-pressed="${sv}" aria-label="Save ${esc(e.title)}">${ic('heart')}</button></div>
+<h3><a href="#/event/${e.slug}" data-pf="${e.id}">${esc(e.title)}</a></h3><p class="mu sm">${when(e)} · ${esc(e.venue)}, ${esc(e.area)}</p><p class="pr">${e.ext?'Tickets on '+esc(e.ext.seller):p?t('from')+' '+M(p):t('free')}${p&&!e.ext?`<span class="mu sm" style="font-weight:500"> (${M(p+fee(p))} with fees)</span>`:''}</p>
+${e.ext?`<a class="btn g sm" href="#/event/${e.slug}">View event</a>`:s=='Sold out'||past(e)?'':`<button class="btn g sm" data-act="qb" data-id="${e.id}">Quick buy</button>`}</article>`};
+const sec=(h,l,more)=>l.length?`<section><div class="sh"><h2>${h}</h2>${more?`<a href="${more}">See all</a>`:''}</div><div class="grid">${l.map(card).join('')}</div></section>`:'';
+const up=()=>EV.filter(e=>!past(e)).filter(e=>S.city=='All'||e.city==S.city||e.city=='Online');
+const vHome=()=>{const f=EV.filter(e=>e.featured),u=up();
+return`<div class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured events">${f.map((e,i)=>`<div class="sl${i?'':' on'}" role="group" aria-label="${i+1} of ${f.length}"><div><p class="ey">${t('karibu')} · ${when(e)}</p><h1 style="font-size:clamp(2.2rem,6vw,4.8rem);margin-top:16px">${esc(e.title)}</h1><p class="hm"><span>${fd(e.start)}, ${tm(e)}</span><span>${esc(e.venue)}, ${esc(e.area)}</span><span>${e.ext?'Tickets on '+esc(e.ext.seller):t('from')+' '+M(minP(e))}</span></p><a class="btn" href="#/event/${e.slug}">${t('get')}</a></div>${im(e.hero||e.banner,e.title+' banner','16/9','50% 40%',e.title,e.category+' · '+fd(e.start))}</div>`).join('')}</div>
+<div class="hc"><div class="bar" aria-hidden="true"><i></i></div>${f.map((e,i)=>`<button class="dot${i?'':' on'}" data-act="slide" data-i="${i}" aria-label="Show slide ${i+1}"></button>`).join('')}</div>
+<div class="chips" style="margin-top:20px" role="group" aria-label="Quick filters">${qchips().map(c=>`<button class="chip" data-act="qf" data-k="${c[1]}" data-v="${c[2]}">${c[0]}</button>`).join('')}</div>
+${sec('Happening this weekend',u.filter(e=>dd(e)>=WK[0]&&dd(e)<=WK[1]),'#/events')}${sec('Trending',[...u].sort((a,b)=>b.trendingScore-a.trendingScore).slice(0,4),'#/events')}${sec('Free events',u.filter(e=>!minP(e)))}
+<section><div class="sh"><h2>Browse by category</h2></div><div class="cats">${CFG.cats.map(c=>`<button class="cat" data-act="qf" data-k="cat" data-v="${c}">${ic(c)}${c}<span class="mu sm" style="font-weight:500">${EV.filter(e=>e.category==c).length} event${EV.filter(e=>e.category==c).length==1?'':'s'}</span></button>`).join('')}</div></section>
+${sec('Near you'+(S.city!='All'?' in '+S.city:''),u.filter(e=>e.city!='Online').slice(0,4),'#/events')}
+<section><div class="sh"><h2>Why people use Pata</h2></div><div class="cats" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"><div class="box"><h3>Straight facts</h3><p class="mu sm">Date, venue and age limit on every page. When something is not listed, we say so.</p></div><div class="box"><h3>No fake urgency</h3><p class="mu sm">No made-up viewer counts or countdowns. "Few left" appears only when the seller data says it.</p></div><div class="box"><h3>Official sellers</h3><p class="mu sm">We link to the seller, so you see the real price before you pay.</p></div></div></section>
+<section class="band"><div><h2>Selling tickets? Keep more of every sale.</h2><p>Set up in minutes. Get paid by M-Pesa.</p></div><a class="btn" href="#/organisers">Sell tickets</a></section>
+<section class="box"><h2>Get the Friday list</h2><p class="mu">One email each Friday with weekend events. Unsubscribe in one tap.</p><form data-demo="Friday list signup" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><input type="email" required autocomplete="email" aria-label="Email" placeholder="you@example.com" style="flex:1;min-width:200px"><button class="btn">Subscribe</button></form></section>`};
+const HASP=EV.some(e=>!e.ext);const qchips=()=>{const has=(k,v)=>up().some(e=>match(e,{q:'',cat:'',date:'',max:0,free:false,online:false,[k]:v}));return[['Today','date','today'],['This weekend','date','weekend'],['Next 7 days','date','week'],['Free','free',true],['Under KES 1,000','max',1000],['Near me','near',1]].filter(c=>c[1]=='near'||has(c[1],c[2]))};
+const match=(e,f)=>{const q=f.q.toLowerCase(),p=minP(e);return(!q||[e.title,e.venue,e.area,e.city,e.category,e.organiser.name,...e.tags].join(' ').toLowerCase().includes(q))&&(!f.cat||e.category==f.cat)&&(!f.free||!p)&&(!f.max||p<=f.max)&&(!f.online||e.city=='Online')&&(!f.date||(f.date=='today'?dd(e)==0:f.date=='weekend'?dd(e)>=WK[0]&&dd(e)<=WK[1]:f.date=='week'?dd(e)<8:true))};
+const list=()=>{const r=up().filter(e=>match(e,S.f));return r.sort((a,b)=>S.f.sort=='trend'?b.trendingScore-a.trendingScore:S.f.sort=='price'?minP(a)-minP(b):Date.parse(a.start)-Date.parse(b.start))};
+const res=()=>{const r=list(),F=S.f;const ch=[[F.q,'q','"'+F.q+'"'],[F.cat,'cat',F.cat],[F.date,'date',F.date],[F.max,'max','Under '+F.max],[F.free,'free','Free only'],[F.online,'online','Online']].filter(c=>c[0]);
+let b;if(!r.length)b=`<div class="box" style="margin-top:24px"><h2>No events match</h2><p class="mu">Try fewer filters, a wider date, or all cities.</p><button class="btn" data-act="clear" style="margin-top:12px">Clear filters</button></div>`;
+else if(F.view=='cal'){const g={};r.forEach(e=>(g[fd(e.start)]=g[fd(e.start)]||[]).push(e));b=Object.entries(g).map(([d,l])=>`<section style="margin-block:24px"><h3>${d}</h3>${l.map(e=>`<a class="tr" href="#/event/${e.slug}"><span><b>${esc(e.title)}</b><br><span class="mu sm">${tm(e)}, ${esc(e.venue)}</span></span><span class="pr">${e.ext?esc(e.ext.seller):M(minP(e))}</span></a>`).join('')}</section>`).join('')}else b=`<div class="grid" style="margin-top:24px">${r.map(card).join('')}</div>`;
+return`<div class="chips" style="margin-top:12px">${ch.map(c=>`<button class="chip on" data-act="rm" data-k="${c[1]}" aria-label="Remove filter ${esc(c[2])}">${esc(c[2])} &times;</button>`).join('')}</div><p class="mu sm" aria-live="polite" style="margin-top:8px">${r.length} event${r.length==1?'':'s'}</p>${b}`};
+const vEvents=()=>{const F=S.f,o=(a,v)=>a.map(x=>`<option value="${x[0]}"${String(F[v])==x[0]?' selected':''}>${x[1]}</option>`).join('');
+return`<h1 style="margin-top:24px;font-size:clamp(1.8rem,4vw,2.6rem)">Find an event</h1><div class="fb"><select data-f="date" aria-label="Date">${o([['','Any date'],['today','Today'],['weekend','This weekend'],['week','Next 7 days']],'date')}</select><select data-f="cat" aria-label="Category">${o([['','All categories'],...CFG.cats.map(c=>[c,c])],'cat')}</select>${HASP?`<select data-f="max" aria-label="Price">${o([['0','Any price'],['500','Under 500'],['1000','Under 1,000'],['3000','Under 3,000']],'max')}</select>`:''}<select data-f="sort" aria-label="Sort">${o([['soon','Soonest'],['trend','Trending'],...(HASP?[['price','Price low to high']]:[])],'sort')}</select>${HASP?`<label class="sp" style="margin:0"><input type="checkbox" data-f="free"${F.free?' checked':''}> Free only</label>`:''}<button class="chip" data-act="view">${F.view=='cal'?'List view':'Calendar view'}</button></div><div id="res">${res()}</div>`};
+const tt=(e,q)=>{let sub=0,n=0,fe=0;e.tiers.forEach(x=>{const k=q[x.id]||0;sub+=k*x.price;fe+=k*fee(x.price);n+=k});return{sub,fe,n,total:sub+fe}};
+const totals=(e,q)=>{const c=tt(e,q);return c.sub==0&&c.n?`<div class="tot"><div class="t"><span>Total</span><span>Free. No fees.</span></div></div>`:`<div class="tot"><div><span>Tickets (${c.n})</span><span>${M(c.sub)}</span></div><div class="mu"><span>Booking fee (${CFG.feePct}% + ${CFG.feeFlat} per ticket)</span><span>${M(c.fe)}</span></div><div class="t"><span>Total</span><span>${M(c.total)}</span></div></div>`};
+const picker=e=>{if(!S.cart||S.cart.id!==e.id)S.cart={id:e.id,q:{}};return`<h3 style="font-size:1.2rem">${esc(e.title)}</h3><p class="mu sm">${fd(e.start)}, ${tm(e)}</p>${e.tiers.map(x=>{const mx=Math.min(x.maxPerOrder,x.remaining),q=S.cart.q[x.id]||0;return`<div class="tr"><div><b>${esc(x.name)}</b> ${x.remaining==0?'<span class="st ok2" style="position:static;background:var(--hot)">Sold out</span>':''}<br><span class="mu sm">${esc(x.perks)}${x.remaining>0&&x.remaining<CFG.low?` &middot; ${x.remaining} left`:''}</span><br><b>${M(x.price)}</b>${x.price?` <span class="mu sm">+ ${M(fee(x.price))} fee</span>`:''}</div><div class="sp" role="group" aria-label="${esc(x.name)} quantity"><button data-act="step" data-t="${x.id}" data-d="-1" aria-label="Fewer ${esc(x.name)}"${q?'':' disabled'}>${ic('minus')}</button><output data-q="${x.id}">${q}</output><button data-act="step" data-t="${x.id}" data-d="1" aria-label="More ${esc(x.name)}"${q<mx?'':' disabled'}>${ic('plus')}</button></div></div>`}).join('')}<p class="mu sm" style="margin-top:8px">Limit per order shown on each ticket. No account needed.</p><div data-tt style="margin:12px 0">${totals(e,S.cart.q)}</div><button class="btn" style="width:100%" data-act="go">Continue to checkout</button>`};
+const extBox=e=>`<h3>Tickets</h3><p>Sold by <b>${esc(e.ext.seller)}</b>. Prices and availability are on their page, so you always see the real price.</p><a class="btn" style="width:100%;margin-block:12px" target="_blank" rel="noopener" href="${esc(e.ext.url||e.ext.src)}">${e.ext.url?'Buy on '+esc(e.ext.seller.split(' (')[0]):'Read event details'}</a><p class="mu sm">Pata lists this event from public sources and does not sell its tickets. Details checked 13 Dec 2026. <a href="${esc(e.ext.src)}" target="_blank" rel="noopener">Source</a></p>`;
+const vEvent=slug=>{const e=EV.find(x=>x.slug==slug);if(!e)return`<h1 style="margin-top:32px">Event not found</h1><p><a href="#/events">Browse events</a></p>`;document.title=e.title+' | '+CFG.brand;const ended=past(e),so=!e.ext&&left(e)==0&&!ended,sim=EV.filter(x=>x!==e&&!past(x)&&x.category==e.category).concat(up().filter(x=>x!==e)).slice(0,4);
+return`<div class="ev" style="margin-top:24px"><div><div class="pw">${im(e.banner,e.title+' banner','16/9','50% 40%',e.title,e.category+' · '+fd(e.start))}</div><h1 style="margin-top:20px">${esc(e.title)}</h1><p class="mu">By ${esc(e.organiser.name)} ${e.organiser.verified?'<span class="st ok2" style="position:static">Verified organiser</span>':''}</p>
+<div class="facts"><div><b>Date</b>${fd(e.start)}</div><div><b>Starts</b>${tm(e)}</div><div><b>Doors open</b>${e.doors?ft(e.doors):'Not listed'}</div><div><b>Venue</b>${esc(e.venue)}, ${esc(e.area)}</div><div><b>Age</b>${esc(e.ageLimit)}</div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn g sm" data-act="save" data-id="${e.id}" aria-pressed="${S.saved.includes(e.id)}">${ic('heart')} Save</button><a class="btn g sm" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(e.title+' '+location.href)}">${ic('share')} WhatsApp</a><button class="btn g sm" data-act="copy">Copy link</button>${e.noTime?'':`<button class="btn g sm" data-act="ics" data-id="${e.id}">${ic('cal')} Add to calendar</button>`}<button class="btn g sm" data-act="split" data-id="${e.id}">Split with friends</button></div>
+${ended?`<div class="box" style="margin-top:20px"><b>This event has ended.</b> See similar upcoming events below.</div>`:''}
+<div class="sec"><h2>About</h2><p>${esc(e.description)}</p></div><div class="sec"><h2>Schedule</h2><ul class="tl">${e.schedule.map(s=>`<li><b>${esc(s[0])}</b><br><span class="mu">${esc(s[1])}</span></li>`).join('')}</ul></div>
+<div class="sec"><h2>Venue</h2><div class="pw" style="max-width:420px">${im(e.venueImg,e.venue+' venue','4/3','50% 50%','Venue photo coming soon')}</div><p style="margin-top:8px"><b>${esc(e.venue)}</b>, ${esc(e.area)}, ${esc(e.city)}. <a href="${e.map}" target="_blank" rel="noopener">Open map</a></p><p class="mu">${esc(e.getThere)}</p></div>
+<div class="sec"><h2>What to know</h2><p>Bring your phone with the ticket QR. Bags may be checked at the gate.</p><p class="mu">${esc(e.access)}</p></div><div class="sec"><h2>Refunds</h2><p>${esc(e.refund)}</p></div>
+<div class="sec"><h2>FAQ</h2><details><summary>Where is my ticket?</summary><p>On the confirmation screen and in My tickets on this device.</p></details><details><summary>Do I need an account?</summary><p>No. Phone number and email are enough.</p></details><details><summary>Can I enter late?</summary><p>Ask the organiser. Entry rules are set by them.</p></details></div></div>
+<aside class="panel box stub" aria-label="Tickets">${ended?'<b>This event has ended.</b>':e.ext?extBox(e):so?`<b>Sold out</b><form data-demo="Waitlist request" style="margin-top:8px"><label for="wl">Email for the waitlist</label><input id="wl" type="email" required autocomplete="email"><button class="btn" style="margin-top:12px;width:100%">Join waitlist</button></form>`:picker(e)}</aside></div>
+${e.ext?`<div class="buy"><b>Tickets on ${esc(e.ext.seller.split(' (')[0])}</b><a class="btn" target="_blank" rel="noopener" href="${esc(e.ext.url||e.ext.src)}">${e.ext.url?'Buy':'Details'}</a></div>`:!ended&&!so?`<div class="buy"><b>${minP(e)?t('from')+' '+M(minP(e)):t('free')}</b><button class="btn" data-act="qb" data-id="${e.id}">${t('get')}</button></div>`:''}
+${sec('Similar events',sim)}`};
+const hold=()=>{clearInterval(hold.i);hold.i=setInterval(()=>{const el=$('#hold');if(!el)return clearInterval(hold.i);const r=S.co.start+CFG.hold*6e4-Date.now();el.innerHTML=r>0?`Your tickets are held for ${String(Math.floor(r/6e4)).padStart(2,'0')}:${String(Math.floor(r%6e4/1e3)).padStart(2,'0')}`:`Hold ended. <button class="btn sm" data-act="rehold">Hold again</button>`},1000)};
+const vCheckout=()=>{const e=S.cart&&EV.find(x=>x.id==S.cart.id),c=e&&tt(e,S.cart.q);if(!e||!c.n)return`<h1 style="margin-top:32px">Nothing to check out yet</h1><p class="mu">Pick an event and tickets first.</p><a class="btn" href="#/events">Browse events</a>`;
+if(!S.co)S.co={step:1,start:Date.now(),ms:'idle',pay:'mpesa',...ls.g('pt_me',{})};const o=S.co,free=c.total==0;
+const sum=`<aside class="box" aria-label="Order summary"><h3>${esc(e.title)}</h3><p class="mu sm">${fd(e.start)}, ${tm(e)}</p><div style="margin-top:8px">${e.tiers.filter(x=>S.cart.q[x.id]).map(x=>`<div class="tr" style="padding:6px 0"><span>${S.cart.q[x.id]} x ${esc(x.name)}</span><span>${M(S.cart.q[x.id]*x.price)}</span></div>`).join('')}</div>${totals(e,S.cart.q)}</aside>`;
+let body;if(o.step==1)body=`<h2>1. Review tickets</h2><p class="mu">Change quantities on the event page.</p><a href="#/event/${e.slug}" class="btn g sm" style="margin-block:12px">Edit tickets</a><br><button class="btn" data-act="next">Continue</button>`;
+else if(o.step==2)body=`<h2>2. Your details</h2><form id="df" novalidate><label for="nm">Full name</label><input id="nm" type="text" autocomplete="name" value="${esc(o.name||'')}"><label for="ph">M-Pesa mobile number</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="0712 345 678" value="${esc(o.phone||'')}"><label for="em">Email (for your ticket)</label><input id="em" type="email" autocomplete="email" value="${esc(o.email||'')}"><details><summary>Name each ticket holder (optional)</summary>${Array.from({length:c.n},(_, i)=>`<input type="text" class="th" aria-label="Ticket holder ${i+1}" placeholder="Holder ${i+1}" style="margin-top:6px">`).join('')}</details><label style="display:flex;gap:8px;font-weight:500"><input type="checkbox" id="rm"> Remember me on this device</label><label style="display:flex;gap:8px;font-weight:500"><input type="checkbox" id="cs"> I agree to the privacy policy and refund terms.</label><div id="fe" aria-live="polite"></div><button class="btn" style="margin-top:16px">Continue to payment</button></form>`;
+else body=`<h2>3. ${free?'Confirm':'Pay'}</h2>${free?`<button class="btn" data-act="done">Get free tickets</button>`:`<div class="tabs" role="tablist"><button class="chip${o.pay=='mpesa'?' on':''}" data-act="pm" data-v="mpesa">M-Pesa</button><button class="chip${o.pay=='card'?' on':''}" data-act="pm" data-v="card">Card</button></div>${o.pay=='mpesa'?`<p>We will send a prompt to <b>${esc(o.phone)}</b> for <b>${M(c.total)}</b>.</p><p class="mu sm">Demo: numbers ending in 0 simulate a cancelled prompt.</p><div aria-live="polite" id="ps" style="margin-block:12px;font-weight:600">${{idle:'',wait:'Waiting for your PIN on your phone...',fail:'<span class="err">'+esc(o.reason||'')+'</span>'}[o.ms]||''}</div><button class="btn" data-act="pay"${o.ms=='wait'?' disabled':''}>${o.ms=='fail'?'Try again':'Send M-Pesa prompt'}</button>`:`<p>You will go to our secure payment page. Card details are never entered here.</p><button class="btn" data-act="pay">Continue to card payment</button>`}`}`;
+return`<h1 style="margin-top:24px;font-size:clamp(1.6rem,4vw,2.4rem)">Checkout</h1><div class="steps" aria-label="Step ${o.step} of 3">${[1,2,3].map(i=>`<div class="${i<=o.step?'on':''}"></div>`).join('')}</div><div class="hold" id="hold" role="timer">Your tickets are held for ${CFG.hold}:00</div><div class="co"><div class="box">${body}</div>${sum}</div>`};
+const tk=x=>{const e=EV.find(y=>y.id==x.eid);return`<div class="tk"><div><b>${esc(e.title)}</b><p class="mu sm">${fd(e.start)}, ${tm(e)}<br>${esc(e.venue)}, ${esc(e.area)}</p><p><b>${esc(x.tier)}</b> &middot; ${esc(x.holder||x.name)}</p><p class="mu sm">${x.code}</p>${e.noTime?'':`<button class="btn g sm" data-act="ics" data-id="${e.id}" style="margin-top:8px">Add to calendar</button>`}</div><button class="q" data-act="qr" data-c="${x.code}" aria-label="Show large QR code">${qr(x.code)}</button></div>`};
+const vTickets=()=>{const T=S.tix,u=T.filter(x=>!past(EV.find(e=>e.id==x.eid))),p=T.filter(x=>past(EV.find(e=>e.id==x.eid)));
+return`<h1 style="margin-top:24px">${t('my')}</h1><p class="mu">Saved on this device. They open without signal once this page has loaded.</p>${T.length?'':'<div class="box" style="margin-top:16px">No tickets yet. <a href="#/events">Find an event</a>.</div>'}${u.length?`<h2 style="margin-block:24px 12px">Upcoming</h2>${u.map(tk).join('')}`:''}${p.length?`<h2 style="margin-block:24px 12px">Past</h2>${p.map(tk).join('')}`:''}<form class="box" data-demo="Find my tickets request" style="margin-top:24px"><h3>Find my tickets</h3><label for="fm">Phone or email used to buy</label><input id="fm" type="text" required autocomplete="username"><button class="btn" style="margin-top:12px">Send code</button></form>`};
+const vOrg=()=>`<h1 style="margin-top:24px">Sell tickets without the hassle</h1><p class="mu" style="max-width:60ch">Create an event, share a link, get paid by M-Pesa. Buyers see every fee upfront, so fewer drop off.</p><section class="box"><h2>Payout calculator</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px"><div><label for="op">Ticket price (KES)</label><input id="op" type="number" min="0" value="1000"></div><div><label for="oq">Tickets sold</label><input id="oq" type="number" min="0" value="200"></div></div><p aria-live="polite" id="oo" style="margin-top:12px;font-weight:700"></p></section><section><h2>How it works</h2><ol class="tl" style="list-style:none"><li><b>1. Create</b> your event page.</li><li><b>2. Share</b> the link on WhatsApp and social media.</li><li><b>3. Scan</b> tickets at the gate.</li><li><b>4. Get paid</b> after the event.</li></ol></section><form class="box" data-demo="Organiser call request"><h2>Talk to us</h2><label for="on">Name</label><input id="on" type="text" required autocomplete="name"><label for="ot">Phone</label><input id="ot" type="tel" required autocomplete="tel"><button class="btn" style="margin-top:12px">Request a call</button></form>`;
+const FAQ=[['I lost my ticket','Open My tickets on the same phone, or use Find my tickets with your phone or email.'],['How do refunds work',CFG.refund],['Can I change my details','Contact us with your ticket code. We can fix names and emails before the event.'],['Can I transfer a ticket','Yes. Send the QR from My tickets. Ask the organiser if names are checked.'],['Is the venue accessible','Each event page lists accessibility notes. Contact us if you need more.']];
+const vHelp=()=>`<h1 style="margin-top:24px">Help and refunds</h1><label for="hq">Search help</label><input id="hq" type="text" placeholder="Try: refund"><div id="fq" style="margin-block:16px">${FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${esc(f[1])}</p></details>`).join('')}</div><div class="box"><h2>Contact</h2><p><a href="tel:${CFG.contact.tel}">Call</a> &middot; <a href="https://wa.me/${CFG.contact.wa}">WhatsApp</a> &middot; <a href="mailto:${CFG.contact.mail}">Email</a></p></div>`;
+const vSaved=()=>`<h1 style="margin-top:24px">Saved</h1>${S.saved.length?`<div class="grid" style="margin-top:20px">${EV.filter(e=>S.saved.includes(e.id)).map(card).join('')}</div>`:'<p class="mu">Tap the heart on any event to save it here.</p>'}`;
+/* ===== router ===== */
+const route=()=>{const[,a,b]=(location.hash.slice(1)||'/').split('/');document.title=CFG.brand+' | Events and tickets in Kenya';$$('.tb a').forEach(x=>x.toggleAttribute('aria-current',x.dataset.t==(a||'home')||(a=='event'&&x.dataset.t=='events')));
+const v={'':vHome,events:vEvents,event:()=>vEvent(b),checkout:vCheckout,tickets:vTickets,organisers:vOrg,help:vHelp,saved:vSaved}[a||''];$('#app').innerHTML=v?v():vHome();scrollTo(0,0);if(a=='checkout'&&S.co)hold();if(a=='organisers')calc();if(!a)car();if(a!='checkout')S.co=a=='event'?S.co:null;i18n();$('#live').textContent=document.title};
+const i18n=()=>{$$('[data-i]').forEach(x=>x.textContent=t(x.dataset.i));$('#lang').textContent=S.lang=='en'?'SW':'EN'};
+const calc=()=>{const f=()=>{const g=(+$('#op').value||0)*(+$('#oq').value||0);$('#oo').textContent=`Ticket sales ${M(g)}. Our fee ${CFG.orgPct}% (${M(Math.round(g*CFG.orgPct/100))}). Your payout ${M(g-Math.round(g*CFG.orgPct/100))}. Buyers pay the booking fee.`};$$('#op,#oq').forEach(x=>x.oninput=f);f()};
+let ct;const car=()=>{const h=$('#hero');if(!h)return;const sl=$$('.sl',h),dots=$$('.dot');let i=0;const go=n=>{i=(n+sl.length)%sl.length;sl.forEach((s,k)=>s.classList.toggle('on',k==i));dots.forEach((d,k)=>d.classList.toggle('on',k==i));const b=$('.bar i');b.style.animation='none';void b.offsetWidth;b.style.animation=''};go.f=go;car.go=go;car.i=()=>i;
+$('.bar i').addEventListener('animationend',()=>go(i+1));h.onmouseenter=h.ontouchstart=()=>h.classList.add('p');h.onmouseleave=()=>h.classList.remove('p');let x0;h.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});h.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)go(i+(d<0?1:-1));setTimeout(()=>h.classList.remove('p'),4000)})};
+/* ===== events ===== */
+const sheet=$('#sheet');
+const ics=e=>{const z=s=>s.replace(/[-:]/g,'').slice(0,15),u=Date.parse(e.start),f=m=>new Date(m).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';const b=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pata//EN','BEGIN:VEVENT','UID:'+e.id+'@pata','DTSTAMP:'+f(Date.now()),'DTSTART:'+f(u),'DTEND:'+f(Date.parse(e.end)),'SUMMARY:'+e.title,'LOCATION:'+e.venue+', '+e.area,'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([b],{type:'text/calendar'}));a.download=e.slug+'.ics';a.click()};
+const finish=rec=>{const e=EV.find(x=>x.id==S.cart.id),o=S.co;e.tiers.forEach(x=>{const n=S.cart.q[x.id]||0;x.remaining-=n});let k=0;const hs=$$('.th').map(i=>i.value);e.tiers.forEach(x=>{for(let i=0;i<(S.cart.q[x.id]||0);i++)S.tix.push({code:'DEMO-'+Math.random().toString(36).slice(2,8).toUpperCase()+'-'+(++k),eid:e.id,tier:x.name,name:o.name,holder:o.holders&&o.holders[k-1]||''})});
+const mine=S.tix.slice(-k);save();$('#app').innerHTML=`<div style="margin-top:32px"><span class="st ok2" style="position:static">${rec?'Confirmed. Receipt '+rec:'Confirmed'}</span><h1 style="margin-top:12px">Karibu! Your tickets are ready</h1><p class="mu">Demo tickets. Real ones are signed by a server and scanned at the gate.</p></div><div style="margin-top:20px">${mine.map(tk).join('')}</div><div class="box"><h3>What happens next</h3><p>1. Keep this phone charged. 2. Open My tickets at the gate. 3. Show the QR to staff.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn g sm" onclick="print()">Print or save as PDF</button><a class="btn g sm" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent('I am going to '+e.title)}">Share on WhatsApp</a><a class="btn sm" href="#/tickets">Go to My tickets</a></div></div>`;S.cart=null;S.co=null;cnt()};
+const cnt=()=>$('#cnt').textContent=S.tix.length;
+document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id,e=id&&EV.find(x=>x.id==id);
+if(a=='save'){const i=S.saved.indexOf(id);i<0?S.saved.push(id):S.saved.splice(i,1);b.setAttribute('aria-pressed',i<0);save();toast(i<0?'Saved':'Removed')}
+else if(a=='qb'){sheet.innerHTML=`<button class="btn g sm" data-act="cl" style="float:right">Close</button>${picker(e)}`;sheet.showModal()}
+else if(a=='cl'){sheet.close()}
+else if(a=='step'){const x=S.cart,ev2=EV.find(y=>y.id==x.id),T=ev2.tiers.find(y=>y.id==b.dataset.t),mx=Math.min(T.maxPerOrder,T.remaining);x.q[T.id]=Math.max(0,Math.min(mx,(x.q[T.id]||0)+ +b.dataset.d));$$(`[data-q="${T.id}"]`).forEach(o=>o.textContent=x.q[T.id]);$$(`[data-t="${T.id}"]`).forEach(k=>k.disabled=+k.dataset.d<0?!x.q[T.id]:x.q[T.id]>=mx);$$('[data-tt]').forEach(o=>o.innerHTML=totals(ev2,x.q))}
+else if(a=='go'){const ev2=EV.find(y=>y.id==S.cart.id);if(!tt(ev2,S.cart.q).n)return toast('Pick at least 1 ticket');S.co=null;sheet.open&&sheet.close();location.hash='#/checkout'}
+else if(a=='ics')ics(e);else if(a=='copy'){try{await navigator.clipboard.writeText(location.href);toast('Link copied')}catch(x){toast('Copy the link from the address bar')}}
+else if(a=='split'){open('https://wa.me/?text='+encodeURIComponent('Join me at '+e.title+' on '+fd(e.start)+'. Tickets: '+location.href+(e.ext?'':' Each ticket is '+M(minP(e)+fee(minP(e)))+' with fees.')),'_blank')}
+else if(a=='slide')car.go(+b.dataset.i);
+else if(a=='qf'){const k=b.dataset.k,v=b.dataset.v;S.f={q:'',cat:'',date:'',max:0,free:false,online:false,sort:S.f.sort,view:S.f.view};if(k=='near'){if(S.city=='All'){S.city='Nairobi';$('#city').value='Nairobi'}}else S.f[k]=k=='max'?+v:k=='free'||k=='online'?true:v;save();location.hash='#/events';route()}
+else if(a=='rm'){const k=b.dataset.k;S.f[k]=typeof S.f[k]=='boolean'?false:k=='max'?0:'';if(k=='q')$('#q').value='';save();$('#res').innerHTML=res()}
+else if(a=='clear'){S.f={...S.f,q:'',cat:'',date:'',max:0,free:false,online:false};$('#q').value='';save();route()}
+else if(a=='view'){S.f.view=S.f.view=='cal'?'list':'cal';save();route()}
+else if(a=='next'){S.co.step++;route()}else if(a=='rehold'){S.co.start=Date.now()}
+else if(a=='pm'){S.co.pay=b.dataset.v;route()}
+else if(a=='pay'){const ev2=EV.find(y=>y.id==S.cart.id),c=tt(ev2,S.cart.q),o=S.co;if(o.pay=='mpesa'){o.ms='wait';route();const r=await PAY.mpesa.stkPush(o.phone,c.total,'ORD-'+Date.now());if(r.ok)finish(r.receipt);else{o.ms='fail';o.reason=r.reason;route()}}else{await PAY.card.redirect({ev:ev2.id,total:c.total});toast('Demo: card page would open now');finish('CARD-SIM')}}
+else if(a=='done')finish();
+else if(a=='qr'){$('#qd').innerHTML=`<div class="qd">${qr(b.dataset.c)}</div><p style="text-align:center;font-weight:700">${b.dataset.c}</p><p class="mu sm" style="text-align:center">Turn your screen brightness up.</p><button class="btn" data-act="cq" style="width:100%">Close</button>`;$('#qd').showModal()}else if(a=='cq')$('#qd').close()});
+document.addEventListener('submit',ev=>{const f=ev.target;if(f.id=='sf'){ev.preventDefault();S.f.q=$('#q').value.trim();save();$('#sg').classList.add('hide');location.hash='#/events';route();return}
+if(f.id=='df'){ev.preventDefault();const o=S.co,n=$('#nm').value.trim(),p=$('#ph').value.replace(/[\s-]/g,''),m=$('#em').value.trim(),x=p.match(/^(?:\+?254|0)?([17]\d{8})$/),er=[];if(n.length<2)er.push('Enter your full name.');if(!x)er.push('Enter a valid Kenyan mobile number, like 0712 345 678.');if(!/^\S+@\S+\.\S+$/.test(m))er.push('Enter a valid email, like name@example.com.');if(!$('#cs').checked)er.push('Tick the box to agree to the privacy policy.');
+if(er.length)return $('#fe').innerHTML=er.map(s=>`<p class="err">${s}</p>`).join('');Object.assign(o,{name:n,phone:'+254'+x[1],email:m,holders:$$('.th').map(i=>i.value)});if($('#rm').checked)ls.s('pt_me',{name:n,phone:o.phone,email:m});o.step=3;return route()}
+if(f.dataset.demo){ev.preventDefault();location.href='mailto:'+CFG.contact.mail+'?subject='+encodeURIComponent(f.dataset.demo)+'&body='+encodeURIComponent($$('input',f).map(x=>x.value).join(' / '));toast('Opening your email app');f.reset()}});
+document.addEventListener('change',e=>{const k=e.target.dataset.f;if(!k)return;S.f[k]=e.target.type=='checkbox'?e.target.checked:k=='max'?+e.target.value:e.target.value;save();$('#res').innerHTML=res()});
+document.addEventListener('input',e=>{if(e.target.id=='hq'){const q=e.target.value.toLowerCase();$$('#fq details').forEach(d=>d.classList.toggle('hide',!d.textContent.toLowerCase().includes(q)))}});
+['pointerenter','touchstart'].forEach(n=>document.addEventListener(n,e=>{const a=e.target.closest&&e.target.closest('[data-pf]');if(a){const v=EV.find(x=>x.id==a.dataset.pf);new Image().src=v.banner}},{passive:true,capture:true}));
+let dq;$('#q').addEventListener('input',e=>{clearTimeout(dq);dq=setTimeout(()=>{const v=e.target.value.toLowerCase().trim(),g=$('#sg');const r=v?EV.filter(x=>[x.title,x.venue,x.area,x.category,...x.tags].join(' ').toLowerCase().includes(v)).slice(0,5):[];g.innerHTML=r.map(x=>`<li><a href="#/event/${x.slug}">${esc(x.title)}<br><span class="mu sm">${esc(x.venue)}, ${esc(x.area)}</span></a></li>`).join('')||(v?'<li class="mu" style="padding:10px">No matches. Try another word.</li>':'');g.classList.toggle('hide',!v)},150)});
+document.addEventListener('click',e=>{if(!e.target.closest('#sf'))$('#sg').classList.add('hide')});
+[sheet,$('#qd')].forEach(d=>d.addEventListener('click',e=>{if(e.target==d)d.close()}));
+$('#city').innerHTML=['All',...CFG.cities].map(c=>`<option value="${c}"${c==S.city?' selected':''}>${c=='All'?'All Kenya':c}</option>`).join('');$('#city').onchange=e=>{S.city=e.target.value;save();route()};
+$('#lang').onclick=()=>{S.lang=S.lang=='en'?'sw':'en';save();route()};
+const th=v=>{document.documentElement.dataset.theme=v;ls.s('pt_th',v);$('#th').innerHTML=ic(v=='dark'?'sun':'moon')};th(ls.g('pt_th',matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));$('#th').onclick=()=>th(document.documentElement.dataset.theme=='dark'?'light':'dark');
+document.querySelector('footer')||document.body.insertAdjacentHTML('beforeend',`<footer><div class="w"><div><b style="font-size:1.5rem;letter-spacing:-.03em">${CFG.brand}</b><p class="mu sm">Real events, real sellers. Made for ${CFG.country}.</p></div><div><b>Discover</b><a href="#/events">All events</a><a href="#/saved">Saved</a></div><div><b>Organisers</b><a href="#/organisers">Sell tickets</a></div><div><b>Help</b><a href="#/help">Refunds and FAQ</a><a href="#/help">Contact</a></div><div><b>We accept</b><p class="mu sm">M-Pesa, Visa, Mastercard</p><a href="#">Back to top</a><p class="mu sm">&copy; <span id="yr"></span> ${CFG.brand}</p></div></div></footer>`);
+$('#yr').textContent=new Date().getFullYear();
+const ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'ItemList',itemListElement:EV.map((e,i)=>({'@type':'ListItem',position:i+1,item:{'@type':'Event',name:e.title,startDate:e.start,endDate:e.end,eventAttendanceMode:e.city=='Online'?'https://schema.org/OnlineEventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode',location:{'@type':'Place',name:e.venue,address:e.area+', '+e.city+', KE'},url:e.ext.url||e.ext.src}}))});document.head.appendChild(ld);
+addEventListener('keydown',e=>{if(e.key=='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$('#q').focus()}});
+addEventListener('hashchange',route);cnt();route();
+</script>
+</body>
+</html>
